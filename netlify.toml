@@ -19,3 +19,9 @@
   to = "/index.html"
   status = 200
   force = false
+
+# Images used in investor emails. Not linked from the site; kept out of search results.
+[[headers]]
+  for = "/email-assets/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
